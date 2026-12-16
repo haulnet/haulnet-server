@@ -26,7 +26,7 @@ import (
 // Set at build time with -ldflags "-X main.version=... -X main.luxonVersion=...".
 var (
 	version      = "dev"
-	luxonVersion = "v1.5"
+	luxonVersion = "v1.6.1"
 )
 
 func main() {

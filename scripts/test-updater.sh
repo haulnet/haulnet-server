@@ -57,7 +57,7 @@ import http.server
 
 class Busy(http.server.BaseHTTPRequestHandler):
     def do_GET(self):
-        body = b'{"haulnet_server":"0.0.2","luxon":"v1.5","rooms":1,"players":2,"accepting":true}'
+        body = b'{"haulnet_server":"0.0.2","luxon":"v1.6.1","rooms":1,"players":2,"accepting":true}'
         self.send_response(200)
         self.end_headers()
         self.wfile.write(body)

@@ -7,8 +7,8 @@ import (
 	"testing"
 )
 
-// Recorded output of the LuxonServer release pinned in luxon.lock (niansa v1.5). The port-busy run had UDP 27000
-// held by another socket; the start run used the config RenderLuxonConfig writes. v1.5 keeps running after
+// Recorded output of the LuxonServer release pinned in luxon.lock (niansa v1.6.1). The port-busy run had UDP 27000
+// held by another socket; the start run used the config RenderLuxonConfig writes. v1.6.1 keeps running after
 // "Failed to bind", so this watcher is what stops haulnetd.
 
 func watch(t *testing.T, name string) (string, bool) {
@@ -35,7 +35,7 @@ func watch(t *testing.T, name string) (string, bool) {
 
 func TestRecordedPortBusyOutputIsReported(t *testing.T) {
 	for name, want := range map[string]string{
-		"v1.5-linux-port-busy.stdout.log": "Failed to bind NameServer to port 27000!",
+		"v1.6.1-linux-port-busy.stdout.log": "Failed to bind NameServer to port 27000!",
 	} {
 		got, ok := watch(t, name)
 		if !ok || got != want {
@@ -45,7 +45,7 @@ func TestRecordedPortBusyOutputIsReported(t *testing.T) {
 }
 
 func TestRecordedStartOutputIsNotReported(t *testing.T) {
-	for _, name := range []string{"v1.5-windows-start.stdout.log"} {
+	for _, name := range []string{"v1.6.1-windows-start.stdout.log"} {
 		if got, ok := watch(t, name); ok {
 			t.Errorf("%s: unexpected failure %q", name, got)
 		}
