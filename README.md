@@ -134,7 +134,7 @@ curl http://<server>:27080/status
 ```
 
 ```json
-{"haulnet_server":"0.1.0","luxon":"v1.5","name":"moscow-1","rooms":3,"players":11,"max_rooms":40,"max_players":200,"cpu_busy":0.04,"accepting":true,"draining":false,"uptime_s":86400}
+{"haulnet_server":"0.1.0","luxon":"v1.6.1","name":"moscow-1","rooms":3,"players":11,"max_rooms":40,"max_players":200,"cpu_busy":0.04,"accepting":true,"draining":false,"uptime_s":86400}
 ```
 
 - `rooms` / `players`: game rooms and the players in them, private rooms included. Voice rooms are not

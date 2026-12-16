@@ -126,7 +126,7 @@ func TestLoadEnvFile(t *testing.T) {
 	}
 }
 
-// testdata/luxon-config.yml is the exact file LuxonServer v1.5 was started with in the contract checks (accepted
+// testdata/luxon-config.yml is the exact file LuxonServer v1.5 and v1.6.1 were started with in the contract checks (accepted
 // without errors or warnings). A change here needs that check again.
 func TestRenderLuxonConfigMatchesCheckedFile(t *testing.T) {
 	want, err := os.ReadFile(filepath.Join("testdata", "luxon-config.yml"))

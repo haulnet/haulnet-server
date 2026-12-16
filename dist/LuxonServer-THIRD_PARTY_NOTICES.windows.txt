@@ -1,15 +1,16 @@
-Third-party notices for luxon_server.exe (LuxonServer v1.5)
+Third-party notices for luxon_server.exe (LuxonServer v1.6.1)
 
-luxon_server.exe in this folder is the unmodified Windows (MSVC) release binary of LuxonServer v1.5
+luxon_server.exe in this folder is the unmodified Windows (MSVC) release binary of LuxonServer v1.6.1
 (https://github.com/niansa/LuxonServer). LuxonServer's own license is in LuxonServer-LICENSE.txt.
 The binary also contains the components below; their copyright notices and license texts follow.
 Haulnet is not affiliated with any of these projects.
 
 Components not in the binary: Tracy (profiling, compiled out), Chart.js (loaded from a CDN by the
-status web page, not embedded), the Microsoft Visual C++ runtime (used from the system, not shipped).
+status web page, not embedded), the Microsoft Visual C++ runtime (used from the system, not shipped), debugbreak.h (included
+by Luxon's ENet sources, BSD-2-Clause, none of its code is called).
 ==============================================================================
 Luxon
-Version: commit 81458d7 (the Luxon submodule of LuxonServer v1.5)
+Version: commit 815d87d (the Luxon submodule of LuxonServer v1.6.1)
 License: BSD-3-Clause
 Source: https://gitlab.com/luxon_project/Luxon
 
@@ -320,7 +321,7 @@ nlohmann/json also contains code from other authors (stated in json.hpp):
 - Hedley, Copyright 2016-2021 Evan Nemerson, CC0-1.0 (public domain dedication, no conditions).
 ==============================================================================
 mini-yaml
-Version: as bundled in LuxonServer v1.5 (src/yaml.cpp, src/yaml.hpp)
+Version: as bundled in LuxonServer v1.6.1 (src/yaml.cpp, src/yaml.hpp)
 License: MIT
 Source: https://github.com/jimmiebergmann/mini-yaml
 
@@ -430,7 +431,7 @@ ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 ==============================================================================
 wepoll
-Version: as bundled in LuxonServer v1.5 (src/wepoll.c)
+Version: as bundled in LuxonServer v1.6.1 (src/wepoll.c)
 License: BSD-2-Clause
 Source: https://github.com/piscisaureus/wepoll
 

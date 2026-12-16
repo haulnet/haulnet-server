@@ -9,16 +9,16 @@ COPY go.mod ./
 COPY cmd ./cmd
 COPY internal ./internal
 ARG VERSION=dev
-ARG LUXON_VERSION=v1.5
+ARG LUXON_VERSION=v1.6.1
 RUN CGO_ENABLED=0 go build -trimpath \
       -ldflags "-s -w -X main.version=${VERSION} -X main.luxonVersion=${LUXON_VERSION}" \
       -o /out/haulnetd ./cmd/haulnetd \
  && cp "$(go env GOROOT)/LICENSE" /out/Go-LICENSE.txt
 
 FROM alpine:${ALPINE_VERSION} AS luxon
-ARG LUXON_VERSION=v1.5
+ARG LUXON_VERSION=v1.6.1
 ARG LUXON_LINUX_ASSET=luxon_server.musl-static.release.linux-x86_64
-ARG LUXON_LINUX_SHA256=012d55eec3001918fe988d9315920470842de6305ed4bdc132fabaf817fe6f96
+ARG LUXON_LINUX_SHA256=e8c68dce50cdd6c6054a176d8ff5cdba5f25d136f5738b4855ad809605a8acf2
 ARG LUXON_LICENSE_SHA256=87ca0810c9a251d379ca432fdcde1b8168e4f172a474b46a32be2386e022e766
 RUN wget -q -O /luxon_server "https://github.com/niansa/LuxonServer/releases/download/${LUXON_VERSION}/${LUXON_LINUX_ASSET}" \
  && echo "${LUXON_LINUX_SHA256}  /luxon_server" | sha256sum -c - \

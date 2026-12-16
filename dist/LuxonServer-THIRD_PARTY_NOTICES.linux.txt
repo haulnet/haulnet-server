@@ -1,16 +1,17 @@
-Third-party notices for luxon_server (LuxonServer v1.5)
+Third-party notices for luxon_server (LuxonServer v1.6.1)
 
-luxon_server in this folder is the unmodified Linux x86_64 static (musl) release binary of LuxonServer v1.5
+luxon_server in this folder is the unmodified Linux x86_64 static (musl) release binary of LuxonServer v1.6.1
 (https://github.com/niansa/LuxonServer, asset luxon_server.musl-static.release.linux-x86_64), built by the
-LuxonServer author's CI on Alpine Linux 3.24 with GCC 15.2.0. LuxonServer's own license is in
+LuxonServer author's CI on Alpine Linux 3.25 with GCC 15.2.0. LuxonServer's own license is in
 LuxonServer-LICENSE.txt. The binary also contains the components below; their copyright notices and license
 texts follow. Haulnet is not affiliated with any of these projects.
 
 Components not in the binary: Tracy (profiling, compiled out), Chart.js (loaded from a CDN by the
-status web page, not embedded), wepoll and embedresource (used only by the Windows build).
+status web page, not embedded), wepoll and embedresource (used only by the Windows build), debugbreak.h (included by
+Luxon's ENet sources, BSD-2-Clause, none of its code is called).
 ==============================================================================
 Luxon
-Version: commit 81458d7 (the Luxon submodule of LuxonServer v1.5)
+Version: commit 815d87d (the Luxon submodule of LuxonServer v1.6.1)
 License: BSD-3-Clause
 Source: https://gitlab.com/luxon_project/Luxon
 
@@ -321,7 +322,7 @@ nlohmann/json also contains code from other authors (stated in json.hpp):
 - Hedley, Copyright 2016-2021 Evan Nemerson, CC0-1.0 (public domain dedication, no conditions).
 ==============================================================================
 mini-yaml
-Version: as bundled in LuxonServer v1.5 (src/yaml.cpp, src/yaml.hpp)
+Version: as bundled in LuxonServer v1.6.1 (src/yaml.cpp, src/yaml.hpp)
 License: MIT
 Source: https://github.com/jimmiebergmann/mini-yaml
 
@@ -506,7 +507,7 @@ its place:
     May you share freely, never taking more than you give.
 ==============================================================================
 musl libc
-Version: 1.2.6 (Alpine package musl-dev 1.2.6-r2, linked statically)
+Version: 1.2.6 (Alpine package musl-dev 1.2.6-r7, linked statically)
 License: MIT (some parts under other permissive terms, listed below)
 Source: https://musl.libc.org/
 
@@ -705,7 +706,7 @@ permissive licensing, and of not having licensing issues being an
 obstacle to adoption, that text has been removed.
 ==============================================================================
 GCC runtime libraries (libstdc++, libgcc, libgcc_eh)
-Version: GCC 15.2.0 (Alpine packages libstdc++-dev and libgcc-static 15.2.0-r5, linked statically)
+Version: GCC 15.2.0 (Alpine packages libstdc++-dev and libgcc-static 15.2.0-r9, linked statically)
 License: GPL-3.0-or-later WITH GCC-exception-3.1 (GCC Runtime Library Exception)
 Source: https://gcc.gnu.org/
 

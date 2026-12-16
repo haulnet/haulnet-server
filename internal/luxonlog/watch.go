@@ -1,7 +1,7 @@
 // Package luxonlog watches LuxonServer's console output for failures it does not act on itself.
 //
-// LuxonServer v1.5 logs "Failed to bind <server> to port <port>!" when a port is taken and then keeps running
-// without that server (src/server_manager.cpp, ServerManager::start_servers and the HTTP server setup). Players
+// LuxonServer (v1.5 and v1.6.1) logs "Failed to bind <server> to port <port>!" when a port is taken and then keeps
+// running without that server (src/server_manager.cpp, ServerManager::start_servers and the HTTP server setup). Players
 // cannot connect, yet the process and its web API look healthy. haulnetd stops instead, so Docker, systemd and
 // haulnet-update see a failed server.
 package luxonlog

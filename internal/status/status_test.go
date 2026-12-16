@@ -14,7 +14,7 @@ import (
 	"time"
 )
 
-// fakeLuxon answers like LuxonServer v1.5's web API (src/http_server.cpp) with one game room, its voice
+// fakeLuxon answers like LuxonServer v1.6.1's web API (src/http_server.cpp) with one game room, its voice
 // room and a hidden private room.
 func fakeLuxon(t *testing.T) *httptest.Server {
 	t.Helper()
@@ -59,7 +59,7 @@ func TestStatusPublishesOnlyCounts(t *testing.T) {
 	svc := &Service{
 		Source:       &Luxon{BaseURL: srv.URL, Client: srv.Client()},
 		Version:      "0.1.0",
-		LuxonVersion: "v1.5",
+		LuxonVersion: "v1.6.1",
 		Name:         "test-1",
 		MaxRooms:     2,
 		Started:      time.Now().Add(-time.Minute),
@@ -81,7 +81,7 @@ func TestStatusPublishesOnlyCounts(t *testing.T) {
 	if err := json.Unmarshal(rec.Body.Bytes(), &r); err != nil {
 		t.Fatal(err)
 	}
-	if r.Rooms != 2 || r.Players != 5 || r.Accepting || r.Name != "test-1" || r.Luxon != "v1.5" || r.UptimeSeconds < 59 {
+	if r.Rooms != 2 || r.Players != 5 || r.Accepting || r.Name != "test-1" || r.Luxon != "v1.6.1" || r.UptimeSeconds < 59 {
 		t.Fatalf("unexpected report %+v", r)
 	}
 }
