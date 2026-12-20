@@ -1,8 +1,10 @@
 # haulnet-server
 
-A ready-to-run game server for [Haulnet](https://github.com/haulnet/haulnet-repo), the mod that lets
+A ready-to-run server for [Haulnet](https://github.com/haulnet/haulnet-repo), the mod that lets
 R.E.P.O. players play without Photon Cloud. Run it on a VPS or a home server, and players with Haulnet can
-host their games on it. The official Haulnet servers run this same package.
+create their lobbies on it. It does what Photon's servers do: it relays messages between the players. The game
+itself runs on the PC of the player who created the lobby and ends when that player leaves. The official Haulnet
+servers run this same package.
 
 Players can [install the Haulnet mod](https://haulnet.cc/docs/install/) through Thunderstore or GitHub Releases.
 
